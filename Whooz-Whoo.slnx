@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="App.Application/App.Application.csproj" />
+  <Project Path="App.WebApi/App.WebApi.csproj" />
+  <Project Path="App/App.Client/App.Client.csproj" />
+  <Project Path="App/App/App.Server.csproj" />
+  <Project Path="Whooz-Whoo.AppHost/Whooz-Whoo.AppHost.csproj" />
+  <Project Path="Whooz-Whoo.ServiceDefaults/Whooz-Whoo.ServiceDefaults.csproj" />
+</Solution>
